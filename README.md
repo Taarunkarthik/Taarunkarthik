@@ -1,67 +1,64 @@
-<div align="center">
-  <img src="assets/profile-header.svg" alt="Taarun — building useful software across privacy, security and AI" width="100%" />
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/hero-light.svg" alt="Hi, I’m Taarun. I turn rough ideas into useful software. CS student at Amrita, Bengaluru." width="100%"></picture>
 
-<p align="center">
-  <a href="https://github.com/Taarunkarthik/BLAST_RADIUS"><img src="https://img.shields.io/badge/DEVELOPER_TOOLS-111A1D?style=flat-square&labelColor=111A1D&color=9CE6C7" alt="Developer tools" /></a>
-  <a href="https://github.com/Taarunkarthik/PRIVACY-SHIELD"><img src="https://img.shields.io/badge/PRIVACY_ENGINEERING-111A1D?style=flat-square&labelColor=111A1D&color=9CE6C7" alt="Privacy engineering" /></a>
-  <a href="https://github.com/Taarunkarthik/JARVIS1"><img src="https://img.shields.io/badge/AI_PRODUCTS-111A1D?style=flat-square&labelColor=111A1D&color=9CE6C7" alt="AI products" /></a>
-</p>
+I like getting into the details of a real problem and building something practical from it. So far that has meant recruiting tools, data privacy, developer tools and a fire alarm built around an ESP32.
 
-<br />
+<a href="https://portfolio1-eight-mu-83.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-light.svg" alt="See my portfolio" height="44"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/taarun-karthik-00437237b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-light.svg" alt="Say hi on LinkedIn" height="44"></picture></a>
 
-### Hey, I’m Taarun.
-
-I build full-stack products, privacy-focused systems, and tools for developers. My projects turn ideas into things people can try, inspect, and build on.
-
-<br />
-
-## Selected work
+## Things I’ve made
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 &nbsp; PrivacyShield</h3>
-      <p>A PostgreSQL privacy platform that finds sensitive data and deploys human-approved masking views while leaving source data untouched.</p>
-      <a href="https://github.com/Taarunkarthik/PRIVACY-SHIELD">Explore the project ↗</a>
+      <a href="https://github.com/Taarunkarthik/JARVIS1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/jarvis-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/jarvis-light.svg" alt="Resume, interview, review" width="100%"></picture></a>
+      <h3>JARVIS</h3>
+      <p>AI-assisted recruiting with separate candidate and admin workspaces. It reads resumes, runs structured interviews and leaves the decision to people. <b>2nd place, MS Spectra 2026.</b></p>
+      <p><sub>React · FastAPI · Supabase</sub></p>
+      <p><a href="https://github.com/Taarunkarthik/JARVIS1">Code</a> &nbsp;·&nbsp; <a href="https://jarvis1-web.onrender.com">Live app</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 &nbsp; BlastRadius</h3>
-      <p>A local-first developer tool that diagnoses project issues and traces how JavaScript or TypeScript failures ripple through a dependency graph.</p>
-      <a href="https://github.com/Taarunkarthik/BLAST_RADIUS">Explore the project ↗</a>
+      <a href="https://github.com/Taarunkarthik/PRIVACY-SHIELD"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/privacyshield-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/privacyshield-light.svg" alt="Emails before and after masking" width="100%"></picture></a>
+      <h3>PrivacyShield</h3>
+      <p>Finds personal data in PostgreSQL and masks it through security-barrier views once a person approves. The source data is never modified.</p>
+      <p><sub>Python · PostgreSQL · Presidio</sub></p>
+      <p><a href="https://github.com/Taarunkarthik/PRIVACY-SHIELD">Code</a> &nbsp;·&nbsp; <a href="https://privacy-shield-gamma.vercel.app/">Live app</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 &nbsp; SecureVault</h3>
-      <p>A secure workspace for file encryption with AES-256-GCM, digital signatures, and integrity checks.</p>
-      <a href="https://github.com/Taarunkarthik/ENCRYPTION-DECRYPTION">Explore the project ↗</a>
+      <a href="https://github.com/Taarunkarthik/BLAST_RADIUS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/blastradius-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/blastradius-light.svg" alt="A broken file and the files that depend on it" width="100%"></picture></a>
+      <h3>BlastRadius</h3>
+      <p>A local-first CLI that finds what is broken in a repository, then traces how far the damage spreads through the JS/TS dependency graph.</p>
+      <p><sub>Python · JavaScript · TypeScript</sub></p>
+      <p><a href="https://github.com/Taarunkarthik/BLAST_RADIUS">Code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 &nbsp; JARVIS</h3>
-      <p>An AI-assisted recruiting app for resume review, structured interviews, and candidate workflows.</p>
-      <a href="https://github.com/Taarunkarthik/JARVIS1">Explore the code ↗</a>
-      &nbsp;·&nbsp;
-      <a href="https://jarvis1-web.onrender.com">Open the live app ↗</a>
+      <a href="https://github.com/Taarunkarthik/ENCRYPTION-DECRYPTION"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/securevault-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/securevault-light.svg" alt="A file going through a padlock" width="100%"></picture></a>
+      <h3>SecureVault</h3>
+      <p>A workspace for encrypting files and text, signing files and checking that nothing has been altered.</p>
+      <p><sub>Java 21 · Spring Boot · React</sub></p>
+      <p><a href="https://github.com/Taarunkarthik/ENCRYPTION-DECRYPTION">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Taarunkarthik/GAS_DETECTION_SYSTEM"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/emberwatch-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/emberwatch-light.svg" alt="Sensor readings crossing a fire threshold" width="100%"></picture></a>
+      <h3>Emberwatch</h3>
+      <p>An ESP32 fire-detection prototype. The alarm works on the device even when the Wi-Fi is down, and a web dashboard shows live readings.</p>
+      <p><sub>C (ESP-IDF) · Node.js · Docker</sub></p>
+      <p><a href="https://github.com/Taarunkarthik/GAS_DETECTION_SYSTEM">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Taarunkarthik/Palc-Networks"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/palc-portal-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/palc-portal-light.svg" alt="A seven-day path ending in a certificate" width="100%"></picture></a>
+      <h3>PalC Training Portal</h3>
+      <p>An internship project: a seven-day onboarding course with role-specific lessons, tests, progress reports and PDF certificates.</p>
+      <p><sub>Node.js · SQLite · JavaScript</sub></p>
+      <p><a href="https://github.com/Taarunkarthik/Palc-Networks">Code</a></p>
     </td>
   </tr>
 </table>
 
-<br />
+**Also on the bench:** [DERGSQL](https://github.com/Taarunkarthik/DERGSQL), emergency routing on a Neo4j road graph. [Cloud Removal](https://github.com/Taarunkarthik/cloud-removal), a U-Net that restores cloudy satellite images. [Exit Code 0](https://github.com/Taarunkarthik/Exit-Code-0-IEEE-CS), a debugging challenge platform I contributed to with IEEE CS at Amrita.
 
-## Tools I use
+## What I reach for
 
-<p>
-  <img src="https://img.shields.io/badge/React-111A1D?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-111A1D?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-111A1D?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-111A1D?style=flat-square&logo=openjdk&logoColor=E76F00" alt="Java" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111A1D?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-</p>
-
-<br />
-
-<div align="center">
-  <sub>Thoughtful software. Useful by design.</sub>
-</div>
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/toolbox-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/toolbox-light.svg" alt="Python, TypeScript, JavaScript, Java, C, React, FastAPI, Spring Boot, Node.js, PostgreSQL, Supabase, Neo4j, Docker, ESP32" width="100%"></picture>
