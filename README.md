@@ -1,17 +1,17 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/hero-light.svg" alt="Hi, I’m Taarun. I turn rough ideas into useful software. CS student at Amrita, Bengaluru." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/hero-light.svg" alt="I turn rough ideas into useful software. Computer Science student at Amrita, Bengaluru." width="100%"></picture>
 
-I like getting into the details of a real problem and building something practical from it. So far that has meant recruiting tools, data privacy, developer tools and a fire alarm built around an ESP32.
+I’m Taarun. I like getting into the details of a problem and building something practical from it. I’m also an executive in Amrita’s IEEE Computer Society student branch, and I’m **open to internships**.
 
-<a href="https://taarunkarthik.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-light.svg" alt="See my portfolio" height="44"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/taarun-karthik-00437237b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-light.svg" alt="Say hi on LinkedIn" height="44"></picture></a>
+<a href="https://taarunkarthik.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-light.svg" alt="Visit my portfolio" height="44"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/taarun-karthik-00437237b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-light.svg" alt="Connect on LinkedIn" height="44"></picture></a>
 
-## Things I’ve made
+## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Taarunkarthik/JARVIS1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/jarvis-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/jarvis-light.svg" alt="Resume, interview, review" width="100%"></picture></a>
       <h3>JARVIS</h3>
-      <p>AI-assisted recruiting with separate candidate and admin workspaces. It reads resumes, runs structured interviews and leaves the decision to people. <b>2nd place, MS Spectra 2026.</b></p>
+      <p>AI-assisted recruiting with separate candidate and admin workspaces. It reads resumes, runs structured interviews and leaves the decision to people. Built with a team, <b>2nd place at MS Spectra 2026.</b></p>
       <p><sub>React · FastAPI · Supabase</sub></p>
       <p><a href="https://github.com/Taarunkarthik/JARVIS1">Code</a> &nbsp;·&nbsp; <a href="https://jarvis1-web.onrender.com">Live app</a></p>
     </td>
@@ -59,6 +59,6 @@ I like getting into the details of a real problem and building something practic
 
 **Also on the bench:** [DERGSQL](https://github.com/Taarunkarthik/DERGSQL), emergency routing on a Neo4j road graph. [Cloud Removal](https://github.com/Taarunkarthik/cloud-removal), a U-Net that restores cloudy satellite images. [Exit Code 0](https://github.com/Taarunkarthik/Exit-Code-0-IEEE-CS), a debugging challenge platform I contributed to with IEEE CS at Amrita.
 
-## What I reach for
+## Tools I reach for
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/toolbox-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/toolbox-light.svg" alt="Python, TypeScript, JavaScript, Java, C, React, FastAPI, Spring Boot, Node.js, PostgreSQL, Supabase, Neo4j, Docker, ESP32" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/toolbox-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/toolbox-light.svg" alt="Python, TypeScript, JavaScript, Java, C, SQL, React, FastAPI, Flask, Spring Boot, Node.js, PostgreSQL, Supabase, Neo4j, Docker, ESP32" width="100%"></picture>
