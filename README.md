@@ -2,7 +2,7 @@
 
 I like getting into the details of a real problem and building something practical from it. So far that has meant recruiting tools, data privacy, developer tools and a fire alarm built around an ESP32.
 
-<a href="https://portfolio1-eight-mu-83.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-light.svg" alt="See my portfolio" height="44"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/taarun-karthik-00437237b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-light.svg" alt="Say hi on LinkedIn" height="44"></picture></a>
+<a href="https://taarunkarthik.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-light.svg" alt="See my portfolio" height="44"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/taarun-karthik-00437237b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-light.svg" alt="Say hi on LinkedIn" height="44"></picture></a>
 
 ## Things I’ve made
 
