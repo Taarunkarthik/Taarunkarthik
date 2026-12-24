@@ -47,13 +47,6 @@ I’m Taarun. I like getting into the details of a problem and building somethin
       <p><sub>C (ESP-IDF) · Node.js · Docker</sub></p>
       <p><a href="https://github.com/Taarunkarthik/GAS_DETECTION_SYSTEM">Code</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Taarunkarthik/Palc-Networks"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/palc-portal-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/palc-portal-light.svg" alt="A seven-day path ending in a certificate" width="100%"></picture></a>
-      <h3>PalC Training Portal</h3>
-      <p>An internship project: a seven-day onboarding course with role-specific lessons, tests, progress reports and PDF certificates.</p>
-      <p><sub>Node.js · SQLite · JavaScript</sub></p>
-      <p><a href="https://github.com/Taarunkarthik/Palc-Networks">Code</a></p>
-    </td>
   </tr>
 </table>
 
