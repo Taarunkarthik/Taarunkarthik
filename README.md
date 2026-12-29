@@ -2,7 +2,7 @@
 
 I’m Taarun. I like getting into the details of a problem and building something practical from it. I’m also an executive in Amrita’s IEEE Computer Society student branch, and I’m **open to internships**.
 
-<a href="https://taarunkarthik.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-light.svg" alt="Visit my portfolio" height="44"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/taarun-karthik-00437237b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-light.svg" alt="Connect on LinkedIn" height="44"></picture></a>
+<a href="https://taarunkarthiks-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-portfolio-light.svg" alt="Visit my portfolio" height="44"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/taarun-karthik-00437237b"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Taarunkarthik/Taarunkarthik/main/assets/link-linkedin-light.svg" alt="Connect on LinkedIn" height="44"></picture></a>
 
 ## Selected projects
 
